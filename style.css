@@ -1,0 +1,175 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #edf2f7, #dfe9f3);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* Heading */
+
+#main-heading {
+  font-size: 42px;
+  color: #2c3e50;
+  margin-bottom: 35px;
+  font-weight: 700;
+}
+
+/* Input Row */
+
+.grid-container {
+  width: 850px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1.3fr 120px;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+
+#todo-input,
+#todo-date {
+  height: 52px;
+  padding: 0 18px;
+  border: 2px solid #d6dce5;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+#todo-input:focus,
+#todo-date:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 10px rgba(74, 144, 226, 0.25);
+}
+
+/* Add Button */
+
+.btn-todo {
+  border: none;
+  border-radius: 10px;
+  background: #4a90e2;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-todo:hover {
+  background: #357bd8;
+  transform: translateY(-2px);
+}
+
+/* Todo List */
+
+.todo-container {
+  width: 850px;
+  max-width: 100%;
+}
+
+/* Each Todo */
+
+.todo-container > div {
+  display: grid;
+  grid-template-columns: 2fr 1.3fr 120px;
+  gap: 15px;
+  align-items: center;
+
+  background: #fff;
+  padding: 18px;
+  margin-bottom: 15px;
+
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.todo-container > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Todo Text */
+
+.todo-container span {
+  font-size: 17px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Date */
+
+.todo-container .todo-date {
+  color: #666;
+  font-weight: 500;
+}
+
+/* Delete Button */
+
+.btn-delete {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b8c0cc;
+  border-radius: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  #main-heading {
+    font-size: 34px;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-todo {
+    height: 50px;
+  }
+
+  .todo-container > div {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .btn-delete {
+    width: 100%;
+  }
+}
