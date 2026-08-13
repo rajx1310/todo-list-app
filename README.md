@@ -41,29 +41,6 @@ todo-app/
 
 ---
 
-## 🎯 How It Works
-
-### 1. Add a Todo
-
-Enter your task in the input field and select a due date.
-
-Click the **Add** button to add the task to the todo list.
-
-### 2. View Your Tasks
-
-Each task displays:
-
-* Todo title
-* Due date
-* Delete button
-
-### 3. Delete a Todo
-
-Click the **Delete** button to remove a task from the list.
-
----
-
- 
 
 ## 📸 Preview
  <img width="1638" height="583" alt="Screenshot 2026-08-11 103654" src="https://github.com/user-attachments/assets/70c3622a-4a5e-41f5-8982-535c1d27f812" />
@@ -81,7 +58,7 @@ If you have an idea that could make this project better, feel free to fork the r
 
 ## 👨‍💻 Author
 
-**Raj Prajapati**
+**Raju Prajapati**
 
 GitHub: https://github.com/rajx1310
 
